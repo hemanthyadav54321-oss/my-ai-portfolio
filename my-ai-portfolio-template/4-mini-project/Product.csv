@@ -1,0 +1,101 @@
+product_id,category,brand,material,color,size,price,features
+PRD0001,Electronics,NovaTech,Aluminium,White,Medium,30055,Wireless;Noise cancellation;Rechargeable
+PRD0002,Furniture,OakNest,Solid Wood,Natural Oak,Small,3451,Assembly required;Scratch resistant;Modern design
+PRD0003,Clothing,NorthPeak,Polyester,Maroon,XXL,616,Lightweight;Casual wear;Fade resistant
+PRD0004,Home & Kitchen,PureLiving,Glass,Red,Large,4706,Dishwasher safe;Easy grip;Daily use
+PRD0005,Sports,ActiveZone,Foam,Red,L,2846,Sweat resistant;Adjustable;Comfort fit
+PRD0006,Electronics,Voltix,Aluminium,Black,6.1 inch,13475,HD display;Energy efficient;Portable
+PRD0007,Furniture,ComfortLine,Metal,Brown,120 x 60 cm,36641,Assembly required;Scratch resistant;Modern design
+PRD0008,Clothing,CottonBay,Cotton,Maroon,L,3361,Lightweight;Casual wear;Fade resistant
+PRD0009,Home & Kitchen,DailyChef,Stainless Steel,Black,2 L,1456,BPA free;Leak resistant;Reusable
+PRD0010,Sports,PeakMotion,Foam,Red,Adjustable,10714,Durable;Portable;Outdoor use
+PRD0011,Electronics,Astra,Stainless Steel,White,Medium,88640,HD display;Energy efficient;Portable
+PRD0012,Furniture,OakNest,Engineered Wood,White,Medium,31793,Sturdy frame;Smooth finish;Warranty
+PRD0013,Clothing,UrbanWeave,Polyester,White,S,2275,Machine washable;Regular fit;Breathable
+PRD0014,Home & Kitchen,KitchenPro,Food-grade Plastic,White,500 ml,3605,Heat resistant;Easy to clean;Durable
+PRD0015,Sports,ActiveZone,Foam,Green,Adjustable,2639,Durable;Portable;Outdoor use
+PRD0016,Electronics,Astra,Plastic,White,15.6 inch,56954,Touch control;Warranty;Lightweight
+PRD0017,Furniture,ComfortLine,Engineered Wood,White,King,33842,Assembly required;Scratch resistant;Modern design
+PRD0018,Clothing,ThreadWorks,Cotton,Navy,M,3857,Machine washable;Regular fit;Breathable
+PRD0019,Home & Kitchen,PureLiving,Food-grade Plastic,Transparent,Small,8818,Heat resistant;Easy to clean;Durable
+PRD0020,Sports,PeakMotion,Rubber,Grey,L,12891,Durable;Portable;Outdoor use
+PRD0021,Electronics,NovaTech,Stainless Steel,Blue,Medium,60269,Bluetooth;USB-C;Fast charging
+PRD0022,Furniture,ComfortLine,Engineered Wood,Brown,Large,43373,Storage space;Easy to clean;Durable
+PRD0023,Clothing,NorthPeak,Denim,Navy,XXL,4743,Machine washable;Regular fit;Breathable
+PRD0024,Home & Kitchen,KitchenPro,Food-grade Plastic,Silver,500 ml,6096,Heat resistant;Easy to clean;Durable
+PRD0025,Sports,ActiveZone,Rubber,Blue,Standard,1589,Lightweight;Non-slip;Training use
+PRD0026,Electronics,ZenByte,Aluminium,Silver,Medium,87273,Touch control;Warranty;Lightweight
+PRD0027,Furniture,UrbanWood,Metal,Natural Oak,Medium,36842,Storage space;Easy to clean;Durable
+PRD0028,Clothing,UrbanWeave,Linen,White,XL,4638,Quick dry;Durable stitching;Modern style
+PRD0029,Home & Kitchen,DailyChef,Glass,Black,500 ml,5688,Dishwasher safe;Easy grip;Daily use
+PRD0030,Sports,ActiveZone,Nylon,Black,S,11896,Lightweight;Non-slip;Training use
+PRD0031,Electronics,Astra,Aluminium,Black,Large,10086,Wireless;Noise cancellation;Rechargeable
+PRD0032,Furniture,ComfortLine,Fabric,White,King,10170,Sturdy frame;Smooth finish;Warranty
+PRD0033,Clothing,NorthPeak,Linen,Olive,M,1171,Machine washable;Regular fit;Breathable
+PRD0034,Home & Kitchen,PureLiving,Ceramic,Red,Small,7800,Dishwasher safe;Easy grip;Daily use
+PRD0035,Sports,PeakMotion,Rubber,Green,L,2089,Sweat resistant;Adjustable;Comfort fit
+PRD0036,Electronics,Astra,Plastic,Blue,Medium,56095,Wireless;Noise cancellation;Rechargeable
+PRD0037,Furniture,ComfortLine,Fabric,White,Small,30540,Assembly required;Scratch resistant;Modern design
+PRD0038,Clothing,ThreadWorks,Cotton,Black,M,1761,Quick dry;Durable stitching;Modern style
+PRD0039,Home & Kitchen,PureLiving,Food-grade Plastic,Black,Small,1109,BPA free;Leak resistant;Reusable
+PRD0040,Sports,FlexFit,Rubber,Green,L,7753,Durable;Portable;Outdoor use
+PRD0041,Electronics,ZenByte,Glass,Silver,Medium,39689,Wireless;Noise cancellation;Rechargeable
+PRD0042,Furniture,OakNest,Solid Wood,Grey,Small,4785,Sturdy frame;Smooth finish;Warranty
+PRD0043,Clothing,NorthPeak,Cotton,Maroon,S,1921,Machine washable;Regular fit;Breathable
+PRD0044,Home & Kitchen,DailyChef,Glass,Red,500 ml,9482,BPA free;Leak resistant;Reusable
+PRD0045,Sports,PeakMotion,Rubber,Green,Standard,9559,Durable;Portable;Outdoor use
+PRD0046,Electronics,Voltix,Plastic,White,Medium,35613,Touch control;Warranty;Lightweight
+PRD0047,Furniture,UrbanWood,Metal,Natural Oak,Large,6253,Assembly required;Scratch resistant;Modern design
+PRD0048,Clothing,CottonBay,Cotton,Black,XXL,2145,Soft fabric;Everyday use;Comfort fit
+PRD0049,Home & Kitchen,HomeEase,Ceramic,Silver,1 L,6203,Heat resistant;Easy to clean;Durable
+PRD0050,Sports,ActiveZone,Foam,Grey,L,10320,Lightweight;Non-slip;Training use
+PRD0051,Electronics,Voltix,Aluminium,Silver,Large,15928,Bluetooth;USB-C;Fast charging
+PRD0052,Furniture,UrbanWood,Metal,Grey,King,15302,Ergonomic;Space saving;Indoor use
+PRD0053,Clothing,NorthPeak,Denim,Maroon,XL,2456,Machine washable;Regular fit;Breathable
+PRD0054,Home & Kitchen,DailyChef,Food-grade Plastic,White,500 ml,207,Heat resistant;Easy to clean;Durable
+PRD0055,Sports,ActiveZone,Polyester,Blue,Adjustable,9337,Shock absorbing;Easy grip;Beginner friendly
+PRD0056,Electronics,NovaTech,Aluminium,Black,Medium,72310,Bluetooth;USB-C;Fast charging
+PRD0057,Furniture,ComfortLine,Engineered Wood,Natural Oak,Medium,4240,Ergonomic;Space saving;Indoor use
+PRD0058,Clothing,UrbanWeave,Cotton,White,M,2443,Machine washable;Regular fit;Breathable
+PRD0059,Home & Kitchen,KitchenPro,Food-grade Plastic,Transparent,1 L,4027,BPA free;Leak resistant;Reusable
+PRD0060,Sports,ActiveZone,Foam,Black,M,12366,Durable;Portable;Outdoor use
+PRD0061,Electronics,ZenByte,Plastic,White,Medium,14967,Touch control;Warranty;Lightweight
+PRD0062,Furniture,OakNest,Fabric,White,Medium,31665,Ergonomic;Space saving;Indoor use
+PRD0063,Clothing,UrbanWeave,Polyester,Navy,S,1981,Quick dry;Durable stitching;Modern style
+PRD0064,Home & Kitchen,KitchenPro,Ceramic,Silver,2 L,5902,Compact;Food safe;Multipurpose
+PRD0065,Sports,RunCraft,Rubber,Black,L,3224,Durable;Portable;Outdoor use
+PRD0066,Electronics,NovaTech,Aluminium,Blue,Large,41913,Touch control;Warranty;Lightweight
+PRD0067,Furniture,OakNest,Fabric,White,Large,4407,Sturdy frame;Smooth finish;Warranty
+PRD0068,Clothing,ThreadWorks,Polyester,White,XL,972,Soft fabric;Everyday use;Comfort fit
+PRD0069,Home & Kitchen,KitchenPro,Stainless Steel,White,Large,5216,Compact;Food safe;Multipurpose
+PRD0070,Sports,RunCraft,Foam,Red,Standard,2384,Sweat resistant;Adjustable;Comfort fit
+PRD0071,Electronics,ZenByte,Glass,Silver,15.6 inch,75392,HD display;Energy efficient;Portable
+PRD0072,Furniture,CasaCraft,Solid Wood,Grey,Large,15273,Sturdy frame;Smooth finish;Warranty
+PRD0073,Clothing,UrbanWeave,Linen,Olive,XL,2149,Quick dry;Durable stitching;Modern style
+PRD0074,Home & Kitchen,HomeEase,Stainless Steel,White,Large,5640,Dishwasher safe;Easy grip;Daily use
+PRD0075,Sports,ActiveZone,Polyester,Blue,M,2713,Lightweight;Non-slip;Training use
+PRD0076,Electronics,NovaTech,Plastic,Blue,15.6 inch,10344,Touch control;Warranty;Lightweight
+PRD0077,Furniture,CasaCraft,Engineered Wood,Natural Oak,120 x 60 cm,27690,Storage space;Easy to clean;Durable
+PRD0078,Clothing,NorthPeak,Cotton,Black,XL,2191,Lightweight;Casual wear;Fade resistant
+PRD0079,Home & Kitchen,PureLiving,Stainless Steel,Transparent,1 L,2137,Compact;Food safe;Multipurpose
+PRD0080,Sports,ActiveZone,Foam,Grey,Standard,10054,Durable;Portable;Outdoor use
+PRD0081,Electronics,ZenByte,Glass,Blue,Medium,63015,Touch control;Warranty;Lightweight
+PRD0082,Furniture,ComfortLine,Engineered Wood,Grey,King,33257,Storage space;Easy to clean;Durable
+PRD0083,Clothing,UrbanWeave,Linen,Black,L,2319,Soft fabric;Everyday use;Comfort fit
+PRD0084,Home & Kitchen,KitchenPro,Ceramic,Transparent,500 ml,2416,BPA free;Leak resistant;Reusable
+PRD0085,Sports,ActiveZone,Foam,Blue,M,1351,Shock absorbing;Easy grip;Beginner friendly
+PRD0086,Electronics,ZenByte,Stainless Steel,Blue,6.1 inch,8960,Wireless;Noise cancellation;Rechargeable
+PRD0087,Furniture,CasaCraft,Fabric,Brown,King,26427,Sturdy frame;Smooth finish;Warranty
+PRD0088,Clothing,ThreadWorks,Denim,White,XL,3831,Lightweight;Casual wear;Fade resistant
+PRD0089,Home & Kitchen,PureLiving,Glass,White,Small,8105,Dishwasher safe;Easy grip;Daily use
+PRD0090,Sports,FlexFit,Polyester,Green,M,7956,Sweat resistant;Adjustable;Comfort fit
+PRD0091,Electronics,NovaTech,Glass,Black,Compact,85045,Touch control;Warranty;Lightweight
+PRD0092,Furniture,UrbanWood,Fabric,White,Small,18548,Sturdy frame;Smooth finish;Warranty
+PRD0093,Clothing,UrbanWeave,Polyester,Olive,L,3163,Quick dry;Durable stitching;Modern style
+PRD0094,Home & Kitchen,KitchenPro,Food-grade Plastic,White,500 ml,7854,Dishwasher safe;Easy grip;Daily use
+PRD0095,Sports,PeakMotion,Polyester,Blue,S,10977,Lightweight;Non-slip;Training use
+PRD0096,Electronics,NovaTech,Plastic,Silver,Compact,82238,Wireless;Noise cancellation;Rechargeable
+PRD0097,Furniture,UrbanWood,Engineered Wood,Natural Oak,Small,38459,Storage space;Easy to clean;Durable
+PRD0098,Clothing,CottonBay,Denim,White,M,1337,Lightweight;Casual wear;Fade resistant
+PRD0099,Home & Kitchen,KitchenPro,Stainless Steel,Transparent,500 ml,5260,Compact;Food safe;Multipurpose
+PRD0100,Sports,FlexFit,Nylon,Black,Standard,11614,Sweat resistant;Adjustable;Comfort fit
