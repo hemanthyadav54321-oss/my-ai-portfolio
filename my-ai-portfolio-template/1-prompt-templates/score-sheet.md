@@ -1,6 +1,6 @@
 # Prompt Engineering Score Sheet
 
-**Name:** Hemanth Yadav  
+**Name:** K Hemanth Yadav  
 **Course:** Generative AI Module
 
 | No. | Prompt Topic | Before Score | After Score |
