@@ -1,6 +1,6 @@
 # My Generative AI Portfolio
 
-**Name:** Hemanth Yadav
+**Name:** K Hemanth Yadav
 **Course:** Generative AI Module
 **Batch / Year:** B.E/B.TECH- COMPUTER SCIENCE ENGINEERING 2024-2028
 
