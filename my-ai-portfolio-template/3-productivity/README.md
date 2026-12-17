@@ -2,7 +2,7 @@
 
 ## Subject: Submission of Generative AI Portfolio Project
 
-Dear Sir/Madam,
+Dear HR Team,
 
 I am writing to share my Generative AI portfolio project for review.
 
