@@ -122,6 +122,6 @@ Through this project, I learned:
 
 ## Author
 
-**Hemanth Yadav**
+**K Hemanth Yadav**
 
 Generative AI Mini Project
