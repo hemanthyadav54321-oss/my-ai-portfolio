@@ -1,6 +1,6 @@
 # AI Coding – Bug Found and Fixed
 
-**Name:** Hemanth Yadav  
+**Name:** K Hemanth Yadav  
 **Course:** Generative AI Module  
 **Project:** Product Data Validation
 
