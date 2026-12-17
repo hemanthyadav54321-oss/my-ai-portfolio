@@ -1,22 +1,36 @@
-# My AI Portfolio
+# My Generative AI Portfolio
 
-**Name:** 
+**Name:** Hemanth Yadav
 **Course:** Generative AI Module
-**Batch / Year:** 
+**Batch / Year:** B.E/B.TECH- COMPUTER SCIENCE ENGINEERING 2024-2028
 
-## About me
-Write 2 to 3 lines about yourself.
+## About Me
 
-## Skills I learned
-- 
-- 
+I am a Computer Science Engineering student interested in Artificial Intelligence, Python development and building practical AI applications.
 
-## My work
-| Day | Folder | What is inside |
-|-----|--------|----------------|
-| 1 | [day1](day1/) | Hallucination log, tool comparison |
-| 2 | [1-prompt-templates](1-prompt-templates/) | 5 best prompts, before and after, score sheet |
-| 3-4 | [2-ai-coding](2-ai-coding/) | Code the AI wrote, a bug I found and fixed |
-| 4 | [3-productivity](3-productivity/) | Summary, email, slide outline |
-| 5 | [4-mini-project](4-mini-project/) | Team project and my role |
-| 5 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed |
+## Skills
+
+- Prompt Engineering
+- Generative AI
+- Python Programming
+- Streamlit
+- Pandas
+- Groq API
+- AI-assisted Coding
+
+## Portfolio Sections
+
+1. About Me
+2. Prompt Engineering – 5 Prompt Templates
+3. AI Coding – Code and Bug Fix
+4. AI Productivity – Summary, Email and Presentation
+5. Individual AI Mini-Project – Product Catalogue Description Writer
+6. Reflection
+
+## Mini Project
+
+Product Catalogue Description Writer built using Python, Streamlit, Pandas and Groq API.
+
+## Project Repository
+
+[View My GitHub Repository](https://github.com/hemanthyadav54321-oss/my-ai-portfolio)
