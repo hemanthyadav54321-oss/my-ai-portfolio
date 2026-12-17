@@ -1,37 +1,24 @@
-# AI Productivity Task 2 – Professional Email
+# Professional Email Writing
 
-**Name:** Hemanth Yadav  
-**Course:** Generative AI Module
-
-## Objective
-
-Use Generative AI to prepare a professional email requesting project submission guidance from a trainer.
-
-## Email
-
-**Subject: Request for Guidance Regarding AI Portfolio Submission**
+## Subject: Submission of Generative AI Portfolio Project
 
 Dear Sir/Madam,
 
-I hope you are doing well.
+I am writing to share my Generative AI portfolio project for review.
 
-I am writing to request your guidance regarding my Generative AI portfolio submission.
+I have created a GitHub portfolio that includes prompt engineering examples, AI-assisted coding, productivity tasks, an individual AI mini-project, and a reflection on my learning experience.
 
-I have been working on completing all the required portfolio sections, including prompt engineering, AI coding, productivity tasks, my individual AI mini-project and reflection.
+My mini-project is **Product Catalogue Description Writer**, developed using Python, Streamlit, Pandas, and the Groq API.
 
-I would appreciate it if you could review my GitHub portfolio and let me know if any additional improvements are required.
+**Portfolio:**  
+https://github.com/hemanthyadav54321-oss/my-ai-portfolio
 
-Thank you for your time and support.
+**Live Demo:**  
+https://my-ai-portfolio-hemant.streamlit.app/
 
-Regards,  
-Hemanth Yadav  
-B.E/B.Tech – Computer Science Engineering  
-2024–2028
+I would appreciate your feedback on my work and any suggestions for improvement.
 
-## AI Tool Used
+Thank you for your guidance and support.
 
-ChatGPT – for drafting and improving the professional email.
-
-## Learning Outcome
-
-I learned how AI can help prepare clear, polite and professionally structured emails.
+Best regards,  
+Hemanth Yadav
