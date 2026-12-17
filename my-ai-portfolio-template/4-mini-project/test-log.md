@@ -1,6 +1,6 @@
 # Product Catalogue Description Writer – Testing Report
 
-**Name:** Hemanth Yadav  
+**Name:** K Hemanth Yadav  
 **Course:** Generative AI Module  
 **Application:** Product Catalogue Description Writer
 
