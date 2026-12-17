@@ -1,6 +1,6 @@
 # AI Coding Portfolio
 
-**Name:** Hemanth Yadav  
+**Name:** K Hemanth Yadav  
 **Course:** Generative AI Module  
 **Topic:** AI-Assisted Python Programming
 
