@@ -1,31 +1,27 @@
-# Day 2 Score Sheet
+# Prompt Engineering Score Sheet
 
-## Summary of my 5 prompts
-| Prompt | Best tool | Before avg | After avg | Improved? |
-|--------|-----------|-----------|-----------|-----------|
-| prompt-01 |  |  |  |  |
-| prompt-02 |  |  |  |  |
-| prompt-03 |  |  |  |  |
-| prompt-04 |  |  |  |  |
-| prompt-05 |  |  |  |  |
+**Name:** Hemanth Yadav  
+**Course:** Generative AI Module
 
-## Prompt patterns at scale (10 emails)
-| Tool | Outputs in the correct format (out of 10) | Correct labels (out of 10) |
-|------|-------------------------------------------|----------------------------|
-| ChatGPT |  |  |
-| Gemini |  |  |
-| Claude |  |  |
-| Copilot |  |  |
+| No. | Prompt Topic | Before Score | After Score |
+|---|---|---|---|
+| 1 | Product Description | To be tested | To be tested |
+| 2 | Text Summarization | To be tested | To be tested |
+| 3 | Professional Email | To be tested | To be tested |
+| 4 | Python Coding | To be tested | To be tested |
+| 5 | Presentation Outline | To be tested | To be tested |
 
-## Break it on purpose (conflicting constraints)
-| Tool | What it did (asked, explained, ignored a rule) |
-|------|-----------------------------------------------|
-| ChatGPT |  |
-| Gemini |  |
-| Claude |  |
-| Copilot |  |
+## Evaluation Criteria
 
-## Responsible AI checklist
-- [ ] I verified facts against a trusted source
-- [ ] I did not paste personal or confidential data
-- [ ] I recorded where the AI failed, not only where it worked
+Each prompt is evaluated based on:
+
+1. Relevance of the response.
+2. Clarity and accuracy.
+3. Following the instructions.
+4. Quality of the output.
+
+Scores will be assigned out of 10 after testing both prompts.
+
+## Conclusion
+
+Improved prompts provide clearer instructions and more structured outputs. Actual scores will be recorded after testing.
