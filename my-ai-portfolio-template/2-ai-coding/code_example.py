@@ -1,6 +1,6 @@
 
 # AI Coding Portfolio
-# Name: Hemanth Yadav
+# Name: K Hemanth Yadav
 # Project: Product Data Validation
 
 import pandas as pd
