@@ -1,6 +1,6 @@
 # AI Productivity Task 1 – Article Summary
 
-**Name:** Hemanth Yadav  
+**Name:** K Hemanth Yadav  
 **Course:** Generative AI Module  
 **Topic:** Applications of Generative AI in Everyday Life
 
